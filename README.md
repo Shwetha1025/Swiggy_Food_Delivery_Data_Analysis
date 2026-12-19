@@ -109,37 +109,21 @@ Conclusion
 This project demonstrates how Python-based data analysis can help understand food delivery operations, revenue patterns, customer preferences, and delivery performance.
 Data Visualizations
 
-1. Top 10 Cities by Orders
+![Top Cities](./CHARTS/top_cities.png)
 
-"Top Cities" (CHARTS/top_cities.png)
+![Food Categories](./CHARTS/food_categories.png)
 
-2. Food Categories Analysis
+![Order Status](./CHARTS/order_status.png)
 
-"Food Categories" (CHARTS/food_categories.png)
+![Payment Methods](./CHARTS/payment_methods.png)
 
-3. Order Status Distribution
+![Revenue by City](./CHARTS/revenue_by_city.png)
 
-"Order Status" (CHARTS/order_status.png)
+![Revenue by Category](./CHARTS/revenue_by_category.png)
 
-4. Payment Method Analysis
+![Delivery Time](./CHARTS/delivery_time_by_city.png)
 
-"Payment Methods" (CHARTS/payment_methods.png)
-
-5. Revenue by City
-
-"Revenue by City" (CHARTS/revenue_by_city.png)
-
-6. Revenue by Food Category
-
-"Revenue by Category" (CHARTS/revenue_by_category.png)
-
-7. Average Delivery Time by City
-
-"Delivery Time" (CHARTS/delivery_time_by_city.png)
-
-8. Customer Ratings by Food Category
-
-"Customer Ratings" (CHARTS/ratings_by_category.png)
+![Customer Ratings](./CHARTS/ratings_by_category.png)
 Author
 
 Shwetha Dasari
