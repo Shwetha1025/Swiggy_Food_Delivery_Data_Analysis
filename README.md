@@ -2,23 +2,15 @@ Swiggy Food Delivery Data Analysis
 
 Project Overview
 
-This project performs Exploratory Data Analysis (EDA) and advanced data analysis on a Swiggy food delivery dataset using Python. It analyzes order trends, revenue, customer ratings, delivery performance, food categories, cities, and payment methods.
+This project analyzes a food delivery dataset using Python to understand order trends, revenue distribution, customer ratings, delivery performance, and payment preferences.
 
-Objectives
+Project Objectives
 
-- Analyze food delivery orders across different cities.
-- Identify the most popular food categories.
-- Understand revenue distribution.
-- Evaluate delivery performance.
-- Analyze customer ratings and order status.
-- Visualize important business insights using charts.
-
-Dataset
-
-- Dataset: Swiggy Food Delivery Data Analysis
-- Records: 15,000 orders
-- Columns: 15
-- Period: January 2025 – December 2025
+- Analyze total orders and revenue.
+- Identify top-performing cities and food categories.
+- Evaluate delivery time and customer ratings.
+- Understand order status and payment preferences.
+- Generate visualizations and actionable business insights.
 
 Technologies Used
 
@@ -28,63 +20,98 @@ Technologies Used
 - Matplotlib
 - Seaborn
 - VS Code
+- Git and GitHub
 
-Project Files
+Dataset Description
 
-- "main.py" – Dataset loading and exploratory data analysis.
-- "visualizations.py" – Basic data visualizations.
-- "insights.py" – Key business insights.
-- "advanced_analysis.py" – Advanced analysis of revenue, delivery time, ratings, and payment methods.
-- "advanced_visualizations.py" – Advanced charts.
-- "Swiggy Food Delivery Data Analysis (2).csv" – Dataset.
+The dataset contains 15,000 food delivery records with information about:
 
-Key Findings
+- Order and customer IDs
+- City and restaurant name
+- Food category
+- Order date and time
+- Order value
+- Delivery time
+- Customer rating
+- Payment method
+- Order status
+- Distance, discount, and delivery fee
 
-- Total orders analyzed: 15,000.
-- Total order value: ₹9,178,830.26.
-- Average order value: ₹611.92.
-- Hyderabad recorded the highest number of orders.
-- North Indian was the most popular food category.
-- UPI was the most commonly used payment method.
-- Average delivery time was 43.23 minutes.
-- Average customer rating was 3.99 out of 5.
-- Delivered orders accounted for 93.89% of all orders.
+Key Performance Indicators
 
-Visualizations
+Metric| Result
+Total Orders| 15,000
+Total Order Value| ₹9,178,830.26
+Average Order Value| ₹611.92
+Average Delivery Time| 43.23 minutes
+Average Customer Rating| 3.99 / 5
 
-The project generates charts for:
+Key Business Insights
 
-- Top cities by number of orders.
-- Food category distribution.
-- Order status distribution.
-- Payment methods.
-- Revenue by city.
-- Revenue by food category.
-- Average delivery time by city.
-- Average customer rating by food category.
+1. Hyderabad recorded the highest number of orders.
+2. North Indian food had the highest order count.
+3. UPI was the most frequently used payment method.
+4. Delivered orders accounted for approximately 93.89% of all orders.
+5. Street Food recorded the highest average customer rating.
+6. Lucknow had the highest average delivery time among the analyzed cities.
+
+Project Visualizations
+
+The "CHARTS" folder contains eight visualizations:
+
+- Top 10 Cities by Orders
+- Food Categories Analysis
+- Order Status Distribution
+- Payment Method Analysis
+- Revenue by City
+- Revenue by Food Category
+- Average Delivery Time by City
+- Customer Ratings by Food Category
+
+Project Structure
+
+Swiggy_Food_Delivery_Data_Analysis/
+│
+├── CHARTS/
+├── main.py
+├── visualizations.py
+├── insights.py
+├── advanced_analysis.py
+├── advanced_visualizations.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── Swiggy Food Delivery Data Analysis (2).csv
 
 How to Run the Project
 
-1. Install Python 3.11 or later.
+1. Clone the repository:
+   "git clone https://github.com/Shwetha1025/Swiggy_Food_Delivery_Data_Analysis.git"
 
-2. Install the required libraries:
-   
-   "pip install pandas numpy matplotlib seaborn openpyxl"
+2. Open the project folder:
+   "cd Swiggy_Food_Delivery_Data_Analysis"
 
-3. Run the Python files:
-   
+3. Install dependencies:
+   "pip install -r requirements.txt"
+
+4. Run the analysis:
    "python main.py"
-   
-   "python visualizations.py"
-   
-   "python insights.py"
-   
+
+5. Run advanced analysis:
    "python advanced_analysis.py"
-   
+
+6. Generate visualizations:
+   "python visualizations.py"
    "python advanced_visualizations.py"
 
 Conclusion
 
-This project demonstrates how Python can be used to analyze food delivery data, identify business trends, understand customer behavior, evaluate delivery performance, and present useful insights through visualizations.
+This project demonstrates how Python-based data analysis can help understand food delivery operations, revenue patterns, customer preferences, and delivery performance.
 
-Note: This project uses the supplied dataset for educational analysis. It does not represent official internal Swiggy business data.
+Author
+
+Shwetha Dasari
+
+Disclaimer
+
+This project uses a sample dataset for educational and analytical purposes. It does not represent official internal Swiggy business data.
